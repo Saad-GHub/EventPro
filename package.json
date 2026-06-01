@@ -1,0 +1,24 @@
+{
+  "name": "event-system",
+  "version": "1.0.0",
+  "description": "Event booking and attendance tracking system",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js"
+  },
+  "keywords": [
+    "events",
+    "booking",
+    "attendance"
+  ],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "cors": "^2.8.6",
+    "dotenv": "^16.6.1",
+    "express": "^4.22.2",
+    "mssql": "^12.5.2",
+    "mysql2": "^3.11.5"
+  }
+}

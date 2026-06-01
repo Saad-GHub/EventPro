@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head><link rel="stylesheet" href="global.css"><title>Home | EventPro</title></head>
+<body>
+
+    <nav class="navbar">
+        <h1 style="display: inline-flex; align-items: center; gap: 10px; margin: 0;">
+            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" style="color: #4F46E5;">
+                <path d="M19 4H5C3.89543 4 3 4.89543 3 6V20C3 21.1046 3.89543 22 5 22H19C20.1046 22 21 21.1046 21 20V6C21 4.89543 20.1046 4 19 4Z" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                <path d="M16 2V6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                <path d="M8 2V6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                <path d="M3 10H21" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                <path d="M12 14L14 16L18 12" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+            EventPro
+        </h1>
+        <ul><li><a href="index.html" class="active">Home</a></li><li><a href="book.html">Book Tickets</a></li><li><a href="validate.html">Validate</a></li><li><a href="attendance.html">Attendance</a></li><li><a href="organizer.html">Organizer</a></li></ul>
+    </nav>
+    <main class="container">
+        <section class="card" style="background: linear-gradient(135deg, #4F46E5, #7C3AED); color: white; text-align: center;">
+            <h1 style="font-size: 2.5rem; margin-bottom: 1rem;">Experience the Best Events</h1>
+            <p>Why book with us? Secure ticketing, real-time tracking, and premium experiences guaranteed.</p>
+        </section>
+        <h2>Available Events</h2><br>
+        <div class="card">
+    <input type="text" id="eventSearch" placeholder="🔍 Search events by name or venue..." onkeyup="filterEvents()">
+</div>
+        <div id="eventsGrid" class="grid-wrap"></div>
+    </main>
+    <footer class="site-footer">
+        <div class="footer-content">
+            <div class="footer-branding">
+                <svg class="footer-logo" width="20" height="20" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <path d="M19 4H5C3.89543 4 3 4.89543 3 6V20C3 21.1046 3.89543 22 5 22H19C20.1046 22 21 21.1046 21 20V6C21 4.89543 20.1046 4 19 4Z" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                    <path d="M3 10H21" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+                <span>EventPro<span class="logo-accent">DB</span></span>
+            </div>
+            <div class="footer-copyright">&copy; 2026 EventPro Systems. All rights reserved.</div>
+            <div class="footer-tech-stack">Powered by Node.js & SQL Server</div>
+        </div>
+    </footer>
+    <script src="home.js"></script>
+</body>
+</html>

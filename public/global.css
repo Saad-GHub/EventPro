@@ -1,0 +1,126 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap');
+:root { --primary: #4F46E5; --bg: #F3F4F6; --card: #FFFFFF; --text: #1F2937; }
+* { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Inter', sans-serif; }
+body { background: var(--bg); color: var(--text); }
+
+/* Navigation */
+.navbar { background: var(--card); padding: 1rem 5%; display: flex; justify-content: space-between; align-items: center; box-shadow: 0 4px 6px -1px rgba(0,0,0,0.05); }
+.navbar h1 { color: var(--primary); font-weight: 800; letter-spacing: -1px;}
+.navbar ul { display: flex; list-style: none; gap: 20px; }
+.navbar a { text-decoration: none; color: var(--text); font-weight: 600; transition: color 0.3s; }
+.navbar a:hover, .navbar a.active { color: var(--primary); }
+
+/* Layouts & Animations */
+.container { max-width: 1200px; margin: 2rem auto; padding: 0 2rem; animation: fadeIn 0.5s ease-in; }
+@keyframes fadeIn { from { opacity: 0; transform: translateY(10px); } to { opacity: 1; transform: translateY(0); } }
+
+.card { background: var(--card); padding: 2rem; border-radius: 16px; box-shadow: 0 10px 15px -3px rgba(0,0,0,0.1); margin-bottom: 2rem; }
+.grid-wrap { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 1.5rem; }
+
+/* Forms & Buttons */
+.form-group { margin-bottom: 1.5rem; }
+label { display: block; font-weight: 600; margin-bottom: 0.5rem; }
+input, select { width: 100%; padding: 0.75rem; border: 1px solid #D1D5DB; border-radius: 8px; outline: none; transition: border 0.3s; }
+input:focus, select:focus { border-color: var(--primary); }
+.btn { background: var(--primary); color: white; padding: 0.75rem 1.5rem; border: none; border-radius: 8px; cursor: pointer; font-weight: 600; width: 100%; transition: transform 0.2s, box-shadow 0.2s; }
+.btn:hover { transform: translateY(-2px); box-shadow: 0 4px 12px rgba(79, 70, 229, 0.4); }
+
+/* Tables */
+table { width: 100%; border-collapse: collapse; margin-top: 1rem; }
+th, td { padding: 1rem; text-align: left; border-bottom: 1px solid #E5E7EB; }
+.badge { padding: 0.25rem 0.75rem; border-radius: 999px; font-size: 0.875rem; font-weight: 600; }
+.badge.green { background: #D1FAE5; color: #065F46; }
+.badge.red { background: #FEE2E2; color: #991B1B; }
+body {
+    background-image: linear-gradient(rgba(248, 250, 252, 0.9), rgba(248, 250, 252, 0.9)), 
+                      url('https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?auto=format&fit=crop&w=1920&q=80');
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+    background-repeat: no-repeat;
+}
+.navbar ul {
+    display: flex;
+    align-items: center;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    gap: 8px;
+}
+
+.navbar ul li a {
+    text-decoration: none;
+    color: #4b5563;
+    font-weight: 500;
+    padding: 8px 16px;
+    border-radius: 20px;
+    transition: all 0.25s ease-in-out;
+    display: inline-block;
+}
+
+.navbar ul li a:hover {
+    background-color: rgba(79, 70, 229, 0.1);
+    color: #4F46E5;
+}
+
+.navbar ul li a.active {
+    background-color: #4F46E5;
+    color: white !important;
+}
+/* Sticky footer setup applied to body */
+body {
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+    margin: 0;
+}
+
+/* Forces footer down by expanding the main container */
+.container {
+    flex: 1;
+}
+
+/* --- FOOTER MAIN CONTAINER --- */
+.site-footer {
+    background: rgba(255, 255, 255, 0.85);
+    backdrop-filter: blur(5px);
+    border-top: 1px solid rgba(226, 232, 240, 0.8);
+    padding: 20px 0;
+    margin-top: 4rem;
+    width: 100%;
+}
+
+/* Clean Flexbox Grid inside footer */
+.footer-content {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+    font-size: 0.9rem;
+    color: #64748b;
+}
+
+/* Branding elements */
+.footer-branding {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    font-weight: 700;
+    color: #1e293b;
+}
+
+.footer-logo {
+    color: #4F46E5;
+}
+
+.logo-accent {
+    color: #7C3AED;
+}
+
+.footer-tech-stack {
+    font-size: 0.8rem;
+    color: #94a3b8;
+    font-weight: 500;
+}
