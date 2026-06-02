@@ -4,11 +4,6 @@ GO
 /*
   View: vw_RevenueAnalytics
   Purpose: Provide per-event sales and revenue summary.
-  Columns:
-    - EventID, EventName: identifies the event
-    - TotalTicketsSold: total number of tickets sold for the event
-    - ProjectedRevenue: total amount actually paid for tickets (sums PricePaid)
-    - StandardTicketsSold, VIPTicketsSold, VVIPTicketsSold: counts by ticket tier
 */
 CREATE OR ALTER VIEW vw_RevenueAnalytics AS
 SELECT
